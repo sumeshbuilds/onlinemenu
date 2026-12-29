@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="132" viewBox="0 0 132 132">
+  <defs>
+    <g id="paisley">
+      <path d="M13 35C1 31-5 18 2 8 9-3 25-8 35-1 43 5 43 17 35 21 29 24 22 21 22 15 22 10 27 8 31 11" fill="none" stroke="#7B223B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M13 27C9 23 8 17 12 12" fill="none" stroke="#7B223B" stroke-width="1.2" stroke-linecap="round"/>
+      <circle cx="16" cy="20" r="1.9" fill="#7B223B"/>
+      <circle cx="24" cy="27" r="1.1" fill="#7B223B"/>
+      <circle cx="9" cy="9" r="1.1" fill="#7B223B"/>
+      <circle cx="39" cy="9" r="1.1" fill="#7B223B"/>
+    </g>
+    <g id="bloom">
+      <g fill="#7B223B">
+        <ellipse rx="2.6" ry="6.5" transform="translate(0 -7)"/>
+        <ellipse rx="2.6" ry="6.5" transform="translate(0 -7) rotate(60)"/>
+        <ellipse rx="2.6" ry="6.5" transform="translate(0 -7) rotate(120)"/>
+        <ellipse rx="2.6" ry="6.5" transform="translate(0 -7) rotate(180)"/>
+        <ellipse rx="2.6" ry="6.5" transform="translate(0 -7) rotate(240)"/>
+        <ellipse rx="2.6" ry="6.5" transform="translate(0 -7) rotate(300)"/>
+      </g>
+      <circle r="2.6" fill="#FBF5E8"/>
+    </g>
+  </defs>
+
+  <g opacity=".10">
+    <use href="#paisley" transform="translate(16 18) rotate(14)"/>
+    <use href="#paisley" transform="translate(84 86) rotate(194)"/>
+    <use href="#bloom" transform="translate(96 34)"/>
+    <use href="#bloom" transform="translate(34 100) scale(.8)"/>
+    <g fill="#7B223B">
+      <circle cx="66" cy="12" r="1.4"/>
+      <circle cx="118" cy="64" r="1.4"/>
+      <circle cx="64" cy="120" r="1.4"/>
+      <circle cx="12" cy="66" r="1.4"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "name": "noor-haveli-digital-menu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Noor Haveli — a premium digital hotel menu card and interactive demo landing page.",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs"
+  }
+}
