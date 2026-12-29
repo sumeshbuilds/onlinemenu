@@ -17,11 +17,50 @@
   <link rel="preload" href="assets/fonts/dm-sans-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/images/banner.jpg" as="image" fetchpriority="high">
   <link rel="stylesheet" href="styles.css">
+  <!-- Tailwind CSS via Play CDN: brand tokens + utility classes for the markup.
+       Preflight is disabled so the bespoke design system in styles.css stays in charge. -->
+  <link rel="preconnect" href="https://cdn.tailwindcss.com">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    window.tailwind = window.tailwind || {};
+    tailwind.config = {
+      corePlugins: { preflight: false },
+      theme: {
+        extend: {
+          colors: {
+            wine: {
+              950: '#1d0610',
+              900: '#2a0a17',
+              850: '#350d1e',
+              800: '#451124',
+              700: '#5c1831',
+              600: '#76223f',
+              500: '#943658'
+            },
+            ink: { DEFAULT: '#2a171b', 2: '#4f3b3b' },
+            muted: '#73605c',
+            paper: { DEFAULT: '#fbf5e8', 2: '#fffaf1' },
+            cream: '#f1e5d1',
+            gold: { DEFAULT: '#d5a04b', deep: '#a77325', light: '#ecc986', pale: '#f4dfb6' },
+            veg: '#23754a',
+            nonveg: '#a03529'
+          },
+          fontFamily: {
+            display: ['Outfit', 'Segoe UI', 'Helvetica Neue', 'sans-serif'],
+            body: ['DM Sans', 'Segoe UI', 'Helvetica Neue', 'sans-serif']
+          },
+          boxShadow: {
+            card: '0 56px 120px -42px rgba(5, 0, 3, 0.9), 0 0 0 1px rgba(240, 205, 143, 0.22), 0 0 0 9px rgba(240, 205, 143, 0.045)'
+          }
+        }
+      }
+    };
+  </script>
   <script src="vendor/qrcode.js" defer></script>
   <script src="script.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#menu">Skip to the menu</a>
+  <a class="fixed left-3 top-3 z-[3000] -translate-y-[160%] rounded-[999px] bg-paper-2 px-[18px] py-3 font-display font-medium text-wine-800 no-underline shadow-[0_12px_30px_rgba(0,0,0,0.34)] transition-transform duration-[250ms] ease-[cubic-bezier(0.22,1,0.36,1)] focus:translate-y-0" href="#menu">Skip to the menu</a>
 
   <!-- Icon sprite -->
   <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
@@ -357,7 +396,7 @@
       </footer>
     </div>
 
-    <p class="stage__credit">Interactive digital menu concept · Noor Haveli, Jaipur</p>
+    <p class="mx-auto mb-0 mt-[26px] flex items-center justify-center gap-3 text-center text-[0.78rem] tracking-[0.045em] text-[rgba(244,221,182,0.68)] before:h-px before:w-[30px] before:flex-none before:bg-[rgba(236,201,134,0.36)] before:content-[''] after:h-px after:w-[30px] after:flex-none after:bg-[rgba(236,201,134,0.36)] after:content-[''] max-[640px]:mt-[18px] max-[640px]:gap-[9px] max-[640px]:px-4 max-[640px]:text-[0.72rem] max-[640px]:before:w-[18px] max-[640px]:after:w-[18px]">Interactive digital menu concept · Noor Haveli, Jaipur</p>
   </div>
 
   <!-- Dish detail dialog -->
@@ -408,8 +447,8 @@
   </dialog>
 
   <!-- Toast -->
-  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
-    <svg class="icon" aria-hidden="true"><use href="#i-sparkle"/></svg>
+  <div class="toast pointer-events-none fixed bottom-[26px] left-1/2 z-[2500] flex max-w-[calc(100vw-32px)] -translate-x-1/2 translate-y-4 items-center gap-[9px] rounded-[999px] border border-solid border-[rgba(236,201,134,0.38)] bg-[#280a16] py-3 pl-4 pr-[19px] text-[0.87rem] leading-[1.4] text-[#fff8ec] opacity-0 shadow-[0_20px_46px_-12px_rgba(4,0,2,0.65)] transition-[opacity,transform] duration-[350ms] ease-[cubic-bezier(0.22,1,0.36,1)] [&.is-visible]:translate-y-0 [&.is-visible]:opacity-100 max-[640px]:bottom-4 max-[640px]:py-[11px] max-[640px]:pl-[14px] max-[640px]:pr-4 max-[640px]:text-[0.82rem]" id="toast" role="status" aria-live="polite" aria-atomic="true">
+    <svg class="h-4 w-4 shrink-0 fill-current text-gold-light" width="16" height="16" aria-hidden="true"><use href="#i-sparkle"/></svg>
     <span id="toastText"></span>
   </div>
 </body>

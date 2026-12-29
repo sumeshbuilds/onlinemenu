@@ -203,27 +203,6 @@ a {
   stroke: none;
 }
 
-.skip-link {
-  position: fixed;
-  top: 12px;
-  left: 12px;
-  z-index: 3000;
-  padding: 12px 18px;
-  border-radius: 999px;
-  background: var(--paper-2);
-  color: var(--wine-800);
-  font-family: var(--font-display);
-  font-weight: 500;
-  text-decoration: none;
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.34);
-  transform: translateY(-160%);
-  transition: transform 0.25s var(--ease);
-}
-
-.skip-link:focus {
-  transform: none;
-}
-
 /* ---------- Stage & card ---------- */
 .stage {
   position: relative;
@@ -244,27 +223,6 @@ a {
   background-image: url("assets/patterns/buti-wine.svg");
   background-size: 132px 132px;
   box-shadow: var(--shadow-card);
-}
-
-.stage__credit {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  margin: 26px auto 0;
-  color: rgba(244, 221, 182, 0.68);
-  font-size: 0.78rem;
-  letter-spacing: 0.045em;
-  text-align: center;
-}
-
-.stage__credit::before,
-.stage__credit::after {
-  content: "";
-  width: 30px;
-  height: 1px;
-  flex: none;
-  background: rgba(236, 201, 134, 0.36);
 }
 
 /* ---------- Shared small pieces ---------- */
@@ -2044,43 +2002,9 @@ a {
   box-shadow: 0 14px 28px -14px rgba(35, 117, 74, 0.65);
 }
 
-/* ---------- Toast ---------- */
+/* The toast is styled with Tailwind utilities in index.html. Keep it hidden until the CDN stylesheet is generated (.flex wins once Tailwind loads). */
 .toast {
-  position: fixed;
-  left: 50%;
-  bottom: 26px;
-  z-index: 2500;
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  max-width: calc(100vw - 32px);
-  padding: 12px 19px 12px 16px;
-  border: 1px solid rgba(236, 201, 134, 0.38);
-  border-radius: 999px;
-  background: #280a16;
-  color: #fff8ec;
-  box-shadow: 0 20px 46px -12px rgba(4, 0, 2, 0.65);
-  font-size: 0.87rem;
-  line-height: 1.4;
-  opacity: 0;
-  pointer-events: none;
-  transform: translate(-50%, 16px);
-  transition:
-    opacity 0.35s var(--ease),
-    transform 0.35s var(--ease);
-}
-
-.toast.is-visible {
-  opacity: 1;
-  transform: translate(-50%, 0);
-}
-
-.toast .icon {
-  width: 16px;
-  height: 16px;
-  color: var(--gold-light);
-  fill: currentColor;
-  stroke: none;
+  display: none;
 }
 
 /* ---------- Keyframes ---------- */
@@ -2531,18 +2455,6 @@ a {
     flex-basis: 100%;
   }
 
-  .stage__credit {
-    margin-top: 18px;
-    padding: 0 16px;
-    font-size: 0.72rem;
-    gap: 9px;
-  }
-
-  .stage__credit::before,
-  .stage__credit::after {
-    width: 18px;
-  }
-
   .share-modal {
     padding: 30px 22px 24px;
   }
@@ -2555,12 +2467,6 @@ a {
 
   .share-modal h2 {
     font-size: 1.72rem;
-  }
-
-  .toast {
-    bottom: 16px;
-    padding: 11px 16px 11px 14px;
-    font-size: 0.82rem;
   }
 }
 
