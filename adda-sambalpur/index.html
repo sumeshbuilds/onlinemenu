@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adda — Biryani se Coffee Tak · Menu &amp; Order · Sambalpur</title>
+  <meta name="description" content="Adda, Sambalpur — Biryani se Coffee Tak. Explore the full in-store menu of 101 dishes: biryani, tandoor, Chinese, curries, breads, soups and coolers. Order on Zomato or Swiggy, or visit us at Fatak, Budharaja.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Adda — Biryani se Coffee Tak · Sambalpur">
+  <meta property="og:description" content="Blue brick walls, yellow tables, and a menu that runs from biryani to cold coffee. Browse the full card, then order on Zomato or Swiggy.">
+  <meta property="og:image" content="assets/images/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0E1B3F">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/images/biryani-plate.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script src="vendor/qrcode.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#menu">Skip to the menu</a>
+
+  <!-- Icon sprite -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+      <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="m8.4 13.3 7.2 4.2M15.6 6.5 8.4 10.7"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.35-3.35"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+      <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15h-.5A2.5 2.5 0 0 1 2 12.5v-8A2.5 2.5 0 0 1 4.5 2h8A2.5 2.5 0 0 1 15 4.5V5"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9L12 2.6Z"/></symbol>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.03 1.02-1.03 2.48s1.06 2.87 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.42-.08-.12-.28-.2-.58-.34M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.9 0-3.17-1.24-6.16-3.48-8.41Z"/></symbol>
+      <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12"/><circle cx="3.6" cy="6" r="1.1" fill="currentColor" stroke="none"/><circle cx="3.6" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="3.6" cy="18" r="1.1" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-veg" viewBox="0 0 18 18"><rect x="1.2" y="1.2" width="15.6" height="15.6" rx="3" fill="#fff"/><rect x="1.2" y="1.2" width="15.6" height="15.6" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="9" cy="9" r="3.9" fill="currentColor"/></symbol>
+      <symbol id="i-nonveg" viewBox="0 0 18 18"><rect x="1.2" y="1.2" width="15.6" height="15.6" rx="3" fill="#fff"/><rect x="1.2" y="1.2" width="15.6" height="15.6" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9 4.6 13.8 13.6H4.2Z" fill="currentColor"/></symbol>
+      <symbol id="i-fire" viewBox="0 0 24 24"><path d="M12 22c4 0 7-2.8 7-6.8 0-2.5-1.3-4.5-3.2-6.1-.4 1.3-1.3 2.2-2.4 2.6.2-2.7-.8-5.6-3.2-7.7-.2 2.7-1.3 4.4-2.7 6.1C6.2 11.8 5 13.3 5 15.2 5 19.2 8 22 12 22Z"/></symbol>
+    </defs>
+  </svg>
+
+  <div class="page" id="top">
+
+    <!-- ============ HERO ============ -->
+    <header class="hero">
+      <svg class="hero__bricks" aria-hidden="true" focusable="false">
+        <defs>
+          <pattern id="brickPattern" width="96" height="48" patternUnits="userSpaceOnUse">
+            <rect width="96" height="48" fill="none"/>
+            <path d="M0 1h96M0 25h96M0 49h96M1 0v25M49 0v25M25 24v25M73 24v25" stroke="rgba(255,246,230,.13)" stroke-width="1.4" fill="none"/>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#brickPattern)"/>
+      </svg>
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="wrap hero__inner">
+        <nav class="hero__bar" aria-label="Brand and quick actions">
+          <a class="brand" href="#top" aria-label="Adda — back to top">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="34" height="34"><rect width="64" height="64" rx="15" fill="#FFC61A"/><path d="M19 47 32 15l13 32M25 36h14" fill="none" stroke="#0E1B3F" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="brand__text">
+              <span class="brand__name">Adda</span>
+              <span class="brand__sub">Biryani se Coffee Tak</span>
+            </span>
+          </a>
+          <div class="hero__bar-right">
+            <span class="status-pill" data-status-pill title="Hours are shown in Indian Standard Time">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-open-status>Open daily · 10 am – 4 pm, 6 – 10 pm</span>
+            </span>
+            <button class="icon-btn icon-btn--light" type="button" data-open-share aria-label="Share this menu">
+              <svg class="ico"><use href="#i-share"/></svg>
+            </button>
+          </div>
+        </nav>
+
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <p class="hero__kicker"><span class="hero__kicker-line" aria-hidden="true"></span>Sambalpur · Fatak, Budharaja</p>
+            <h1 class="hero__title">Adda</h1>
+            <p class="hero__tagline">Biryani se <span class="hero__tagline-hl">Coffee Tak<svg class="hero__underline" viewBox="0 0 220 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9c36-5 84-8 128-6 28 1 56 3 86 2" fill="none" stroke="#FFC61A" stroke-width="5" stroke-linecap="round"/></svg></span></p>
+            <p class="hero__lead">Blue brick walls, yellow tables and a kitchen that runs from biryani to tandoor, Chinese and curries — then cools you down with coffee, lassi and ice-cream. Dine in, take away, or get it delivered.</p>
+
+            <div class="hero__cta">
+              <a class="btn btn--yellow" href="#menu">
+                Browse the menu
+                <svg class="ico"><use href="#i-arrow-down"/></svg>
+              </a>
+              <a class="btn btn--outline-light" href="https://www.zomato.com/sambalpur/adda-sambalpur-locality/order" target="_blank" rel="noopener">
+                Order on Zomato
+                <svg class="ico"><use href="#i-arrow-up-right"/></svg>
+              </a>
+            </div>
+
+            <ul class="hero__meta">
+              <li><svg class="ico"><use href="#i-pin"/></svg>Over Bridge Road, Fatak</li>
+              <li><svg class="ico"><use href="#i-list"/></svg><span data-dish-count>101 dishes</span> on the card</li>
+              <li><svg class="ico"><use href="#i-star"/></svg>4.2★ on Zomato &amp; Swiggy</li>
+            </ul>
+          </div>
+
+          <div class="hero__shots">
+            <figure class="hero__shot hero__shot--main">
+              <img src="assets/images/biryani-plate.jpg" width="1040" height="780" alt="A plate of chicken biryani at Adda with boiled egg, salan and onion raita on the side." fetchpriority="high" decoding="async">
+              <figcaption class="hero__price-tag"><span>Chicken Biryani</span><b>from ₹150</b></figcaption>
+            </figure>
+            <figure class="hero__shot hero__shot--side">
+              <img src="assets/images/interior-brick.webp" width="1000" height="563" alt="Adda's dining room: a deep blue brick wall, a yellow table and orange wooden chairs." loading="lazy" decoding="async">
+            </figure>
+
+            <div class="badge" aria-hidden="true">
+              <svg class="badge__ring" viewBox="0 0 120 120">
+                <defs><path id="badgeArc" d="M60 60m-43 0a43 43 0 1 1 86 0a43 43 0 1 1-86 0"/></defs>
+                <circle cx="60" cy="60" r="58" fill="#FFC61A"/>
+                <circle cx="60" cy="60" r="30" fill="none" stroke="#0E1B3F" stroke-width="1.4" stroke-dasharray="2 4"/>
+                <text font-family="'Bricolage Grotesque', 'Arial Black', sans-serif" font-size="9.6" font-weight="800" letter-spacing="0.9" fill="#0E1B3F"><textPath href="#badgeArc" startOffset="0">BIRYANI SE COFFEE TAK · SAMBALPUR · </textPath></text>
+              </svg>
+              <span class="badge__star">✦</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ============ TICKER ============ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <ul class="ticker__list">
+          <li>Chicken Biryani</li><li>Chilly Chicken</li><li>Tandoori Chicken</li><li>Paneer Tikka</li><li>Hakka Chowmin</li><li>Mushroom Soup</li><li>Cold Coffee</li><li>Lassi</li><li>Butter Naan</li><li>Chicken Lollipop</li>
+        </ul>
+        <ul class="ticker__list">
+          <li>Chicken Biryani</li><li>Chilly Chicken</li><li>Tandoori Chicken</li><li>Paneer Tikka</li><li>Hakka Chowmin</li><li>Mushroom Soup</li><li>Cold Coffee</li><li>Lassi</li><li>Butter Naan</li><li>Chicken Lollipop</li>
+        </ul>
+      </div>
+    </div>
+
+    <main>
+      <!-- ============ FAVOURITES ============ -->
+      <section class="section picks" id="favourites" aria-labelledby="picksTitle">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="kicker"><span class="kicker__dot" aria-hidden="true"></span>Start here</p>
+              <h2 class="section-title" id="picksTitle">The plates that leave the counter most.</h2>
+            </div>
+            <p class="section-aside">Four safe bets for a first visit — tap any card to jump straight to it on the card.</p>
+          </div>
+
+          <div class="picks__grid">
+            <button class="pick" type="button" data-goto="chicken-biryani">
+              <span class="pick__media">
+                <img src="assets/images/biryani-plate.jpg" width="1040" height="780" alt="Chicken biryani served with salan and raita." loading="lazy" decoding="async">
+                <span class="pick__price"><small>from</small> ₹150</span>
+              </span>
+              <span class="pick__body">
+                <span class="pick__name">Chicken Biryani</span>
+                <span class="pick__sub">Also in Hyderabadi, Mughlai with egg and leg-piece.</span>
+                <span class="pick__go">Find on menu <svg class="ico"><use href="#i-arrow-right"/></svg></span>
+              </span>
+            </button>
+
+            <button class="pick" type="button" data-goto="chilly-chicken-b">
+              <span class="pick__media">
+                <img src="assets/images/dish-chilli-chicken.webp" width="512" height="341" alt="Chilli chicken tossed with capsicum and onion." loading="lazy" decoding="async">
+                <span class="pick__price"><small>from</small> ₹150</span>
+              </span>
+              <span class="pick__body">
+                <span class="pick__name">Chilly Chicken</span>
+                <span class="pick__sub">Eight pieces, bone-in or boneless.</span>
+                <span class="pick__go">Find on menu <svg class="ico"><use href="#i-arrow-right"/></svg></span>
+              </span>
+            </button>
+
+            <button class="pick" type="button" data-goto="chicken-lollipop">
+              <span class="pick__media">
+                <img src="assets/images/dish-lollipop.webp" width="512" height="341" alt="Chicken lollipops with foil-wrapped bones." loading="lazy" decoding="async">
+                <span class="pick__price">₹190</span>
+              </span>
+              <span class="pick__body">
+                <span class="pick__name">Chicken Lollipop</span>
+                <span class="pick__sub">Six pieces. The table snack.</span>
+                <span class="pick__go">Find on menu <svg class="ico"><use href="#i-arrow-right"/></svg></span>
+              </span>
+            </button>
+
+            <button class="pick" type="button" data-goto="mushroom-soup">
+              <span class="pick__media">
+                <img src="assets/images/dish-soup.webp" width="512" height="341" alt="A bowl of dark mushroom soup topped with spring onion." loading="lazy" decoding="async">
+                <span class="pick__price">₹90</span>
+              </span>
+              <span class="pick__body">
+                <span class="pick__name">Mushroom Soup</span>
+                <span class="pick__sub">From the Soup Corner — five bowls in all.</span>
+                <span class="pick__go">Find on menu <svg class="ico"><use href="#i-arrow-right"/></svg></span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ MENU ============ -->
+      <section class="section menu" id="menu" aria-labelledby="menuTitle">
+        <div class="wrap">
+          <div class="section-head section-head--menu">
+            <div>
+              <p class="kicker"><span class="kicker__dot" aria-hidden="true"></span>The full card</p>
+              <h2 class="section-title" id="menuTitle">Adda's menu, dish by dish.</h2>
+            </div>
+            <div class="menu__legend" aria-label="Diet marker legend">
+              <span class="legend__item"><svg class="diet diet--veg" aria-hidden="true"><use href="#i-veg"/></svg>Vegetarian</span>
+              <span class="legend__item"><svg class="diet diet--nonveg" aria-hidden="true"><use href="#i-nonveg"/></svg>Non-vegetarian</span>
+              <span class="legend__item legend__item--note">Prices in ₹, from the in-store card</span>
+            </div>
+          </div>
+
+          <div class="menu-card">
+            <div class="toolbar" id="toolbar">
+              <div class="toolbar__row">
+                <label class="search" for="menuSearch">
+                  <svg class="ico search__ico" aria-hidden="true"><use href="#i-search"/></svg>
+                  <input id="menuSearch" type="search" inputmode="search" autocomplete="off" placeholder="Search dish — biryani, paneer…" aria-label="Search the menu">
+                  <button class="search__clear" id="searchClear" type="button" aria-label="Clear search" hidden>
+                    <svg class="ico"><use href="#i-close"/></svg>
+                  </button>
+                </label>
+                <div class="seg" role="group" aria-label="Filter by diet">
+                  <button class="seg__btn is-active" type="button" data-diet="all" aria-pressed="true">All</button>
+                  <button class="seg__btn" type="button" data-diet="veg" aria-pressed="false"><svg class="diet diet--veg" aria-hidden="true"><use href="#i-veg"/></svg>Veg</button>
+                  <button class="seg__btn" type="button" data-diet="nonveg" aria-pressed="false"><svg class="diet diet--nonveg" aria-hidden="true"><use href="#i-nonveg"/></svg>Non-veg</button>
+                </div>
+              </div>
+              <nav class="chips" id="chips" aria-label="Jump to a menu section"></nav>
+              <p class="toolbar__status" id="menuStatus" role="status" aria-live="polite">Loading the menu…</p>
+            </div>
+
+            <noscript>
+              <p class="noscript">The interactive menu needs JavaScript. You can still call <a href="tel:+918895918224">+91 88959 18224</a> or <a href="https://www.zomato.com/sambalpur/adda-sambalpur-locality/order" target="_blank" rel="noopener">order on Zomato</a>.</p>
+            </noscript>
+
+            <div class="menu-list" id="menuList"></div>
+
+            <div class="empty" id="menuEmpty" hidden>
+              <p class="empty__emoji" aria-hidden="true">🍽️</p>
+              <h3 class="empty__title">Nothing on the card by that name.</h3>
+              <p class="empty__text" id="menuEmptyText">Try a shorter word, or clear the filters to see all 101 dishes.</p>
+              <div class="empty__actions">
+                <button class="btn btn--navy" type="button" id="emptyReset">Show the full menu</button>
+              </div>
+            </div>
+
+            <div class="menu-notes">
+              <p><strong>Good to know:</strong> rates above are transcribed from the in-store menu card and can change without notice. Online menus on Zomato and Swiggy carry their own prices and portions.</p>
+              <p><strong>B/L · B</strong> are portion codes printed against starters — the kitchen will confirm whether that means boneless or bone-in for your order. <strong>Fry / Dry</strong> on Masala Papad is your choice of papad.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ORDER ============ -->
+      <section class="section order" id="order" aria-labelledby="orderTitle">
+        <div class="wrap">
+          <div class="section-head section-head--onDark">
+            <div>
+              <p class="kicker kicker--yellow"><span class="kicker__dot" aria-hidden="true"></span>Biryani at home</p>
+              <h2 class="section-title" id="orderTitle">Order in, or call the counter.</h2>
+            </div>
+            <p class="section-aside">Adda delivers around Sambalpur through Zomato and Swiggy. For takeaway or a table, ring the counter.</p>
+          </div>
+
+          <div class="order__grid">
+            <article class="order-card order-card--zomato">
+              <div class="order-card__top">
+                <span class="brandword brandword--zomato" aria-label="Zomato">zomato</span>
+                <span class="order-card__chip">Delivery</span>
+              </div>
+              <p class="order-card__rating"><svg class="ico ico--fill" aria-hidden="true"><use href="#i-star"/></svg><b>4.2</b><span>delivery rating · 7,000+ ratings</span></p>
+              <p class="order-card__text">The full online card — biryani, breads, combos, mains and summer coolers — delivered around Sambalpur.</p>
+              <a class="btn btn--navy btn--block" href="https://www.zomato.com/sambalpur/adda-sambalpur-locality/order" target="_blank" rel="noopener">
+                Order on Zomato
+                <svg class="ico"><use href="#i-arrow-up-right"/></svg>
+              </a>
+            </article>
+
+            <article class="order-card order-card--swiggy">
+              <div class="order-card__top">
+                <span class="brandword brandword--swiggy" aria-label="Swiggy">Swiggy</span>
+                <span class="order-card__chip">Delivery</span>
+              </div>
+              <p class="order-card__rating"><svg class="ico ico--fill" aria-hidden="true"><use href="#i-star"/></svg><b>4.2</b><span>rating · 1.6K+ ratings</span></p>
+              <p class="order-card__text">Adda Biriyani Hub on Swiggy — biryani, North Indian and Chinese, sent out hot from the Phatak kitchen.</p>
+              <a class="btn btn--navy btn--block" href="https://www.swiggy.com/city/sambalpur/adda-biriyani-hub-budharaja-phatak-rest224745" target="_blank" rel="noopener">
+                Order on Swiggy
+                <svg class="ico"><use href="#i-arrow-up-right"/></svg>
+              </a>
+            </article>
+
+            <article class="order-card order-card--call">
+              <div class="order-card__top">
+                <span class="order-card__label">Takeaway &amp; phone orders</span>
+                <span class="order-card__chip order-card__chip--dark">Counter</span>
+              </div>
+              <p class="order-card__phone"><a href="tel:+918895918224">+91 88959 18224</a></p>
+              <p class="order-card__text">Call the counter for today's specials, takeaway or a table for the family. The number listed on Zomato and Google.</p>
+              <div class="order-card__actions">
+                <a class="btn btn--navy" href="tel:+918895918224">
+                  <svg class="ico"><use href="#i-phone"/></svg>
+                  Call now
+                </a>
+                <a class="btn btn--outline-dark" href="https://wa.me/918895918224?text=Hi%20Adda%2C%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener">
+                  <svg class="ico"><use href="#i-whatsapp"/></svg>
+                  WhatsApp
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <p class="order__note"><span aria-hidden="true">☀</span> <strong>Summer specials on the Zomato online menu:</strong> Cold Coffee ₹89 · Cold Coffee with Ice-Cream ₹109 · Lassi ₹109. Online rates may differ from the in-store card.</p>
+        </div>
+      </section>
+
+      <!-- ============ PHOTOS ============ -->
+      <section class="section photos" id="photos" aria-labelledby="photosTitle">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="kicker"><span class="kicker__dot" aria-hidden="true"></span>Inside the adda</p>
+              <h2 class="section-title" id="photosTitle">Blue bricks, yellow tables, full plates.</h2>
+            </div>
+            <p class="section-aside">Real photos from the dining room and the tables. Tap any photo to see it bigger.</p>
+          </div>
+
+          <div class="gallery">
+            <figure class="gallery__item gallery__item--a">
+              <button class="shot" type="button" data-full="assets/images/interior-brick.webp" data-caption="Adda's dining room — cobalt brick wall, yellow table, orange chairs. Photo: Yappe listing.">
+                <img src="assets/images/interior-brick.webp" width="1000" height="563" alt="The dining room with a cobalt blue brick wall, a yellow table and orange wooden chairs." loading="lazy" decoding="async">
+                <span class="shot__cap">The dining room</span>
+              </button>
+            </figure>
+            <figure class="gallery__item gallery__item--b">
+              <button class="shot" type="button" data-full="assets/images/biryani-raita.webp" data-caption="Biryani served with salan and onion raita. Photo: Yappe listing.">
+                <img src="assets/images/biryani-raita.webp" width="750" height="1000" alt="A plate of biryani with steel bowls of salan and onion raita, and another plate of rice behind it." loading="lazy" decoding="async">
+                <span class="shot__cap">Biryani, salan &amp; raita</span>
+              </button>
+            </figure>
+            <figure class="gallery__item gallery__item--c">
+              <button class="shot" type="button" data-full="assets/images/biryani-plate.jpg" data-caption="Chicken biryani plate with egg, salan and raita. Photo: Zomato review.">
+                <img src="assets/images/biryani-plate.jpg" width="1040" height="780" alt="A plate of chicken biryani with boiled egg, served with salan and onion raita." loading="lazy" decoding="async">
+                <span class="shot__cap">Chicken biryani, plate</span>
+              </button>
+            </figure>
+            <figure class="gallery__item gallery__item--d">
+              <button class="shot" type="button" data-full="assets/images/dish-lollipop.webp" data-caption="Chicken lollipop — six pieces to a plate. Dish photo from Adda's magicpin listing.">
+                <img src="assets/images/dish-lollipop.webp" width="512" height="341" alt="Six chicken lollipops with foil-wrapped bones arranged on a long white plate." loading="lazy" decoding="async">
+                <span class="shot__cap">Chicken lollipop</span>
+              </button>
+            </figure>
+            <figure class="gallery__item gallery__item--e">
+              <button class="shot" type="button" data-full="assets/images/interior-table.webp" data-caption="The corner table by the blue brick wall. Photo supplied by the restaurant.">
+                <img src="assets/images/interior-table.webp" width="1360" height="765" alt="A corner table with a yellow top and orange chairs against a blue brick wall." loading="lazy" decoding="async">
+                <span class="shot__cap">The corner table</span>
+              </button>
+            </figure>
+            <figure class="gallery__item gallery__item--f">
+              <button class="shot" type="button" data-full="assets/images/dish-chilli-chicken.webp" data-caption="Chilly chicken with capsicum and onion. Dish photo from Adda's magicpin listing.">
+                <img src="assets/images/dish-chilli-chicken.webp" width="512" height="341" alt="Chilli chicken with capsicum, onion and dried chillies in a white bowl." loading="lazy" decoding="async">
+                <span class="shot__cap">Chilly chicken</span>
+              </button>
+            </figure>
+          </div>
+          <p class="photos__credit">Photos: Adda's listings on Zomato, magicpin and Yappe, plus a photo supplied by the restaurant.</p>
+        </div>
+      </section>
+
+      <!-- ============ VISIT ============ -->
+      <section class="section visit" id="visit" aria-labelledby="visitTitle">
+        <div class="wrap">
+          <div class="visit__grid">
+            <div class="visit__info">
+              <p class="kicker"><span class="kicker__dot" aria-hidden="true"></span>Visit</p>
+              <h2 class="section-title" id="visitTitle">Find the adda near the over bridge.</h2>
+
+              <div class="visit__rows">
+                <div class="visit__row">
+                  <span class="visit__ico"><svg class="ico"><use href="#i-pin"/></svg></span>
+                  <div>
+                    <h3>Address</h3>
+                    <p>Over Bridge Road, Fatak, Budharaja,<br>Sambalpur, Odisha 768003</p>
+                    <a class="textlink" href="https://www.google.com/maps/place?q=place_id:ChIJN3nva4kWIToR2YkzvS8oxPM" target="_blank" rel="noopener">Open in Google Maps <svg class="ico"><use href="#i-arrow-up-right"/></svg></a>
+                  </div>
+                </div>
+
+                <div class="visit__row">
+                  <span class="visit__ico"><svg class="ico"><use href="#i-clock"/></svg></span>
+                  <div>
+                    <h3>Hours <span class="visit__live" data-status-pill><span class="status-dot" aria-hidden="true"></span><span data-open-status>Open daily · 10 am – 4 pm, 6 – 10 pm</span></span></h3>
+                    <dl class="hours">
+                      <div><dt>Lunch</dt><dd>10:00 am – 4:00 pm</dd></div>
+                      <div><dt>Dinner</dt><dd>6:00 pm – 10:00 pm</dd></div>
+                      <div><dt>Days</dt><dd>Every day</dd></div>
+                    </dl>
+                  </div>
+                </div>
+
+                <div class="visit__row">
+                  <span class="visit__ico"><svg class="ico"><use href="#i-phone"/></svg></span>
+                  <div>
+                    <h3>Phone</h3>
+                    <p><a class="textlink textlink--plain" href="tel:+918895918224">+91 88959 18224</a></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <aside class="visit__card">
+              <p class="visit__card-kicker">Landmark</p>
+              <p class="visit__card-title">Blue brick wall.<br>Yellow table.<br>That's the one.</p>
+              <p class="visit__card-text">On Over Bridge Road at Fatak, Budharaja — just off the over bridge. Look for the <strong>Adda Biryani Hub</strong> signboard.</p>
+              <div class="visit__actions">
+                <a class="btn btn--yellow" href="https://www.google.com/maps/dir/?api=1&amp;destination=21.4791751,83.9781192" target="_blank" rel="noopener">
+                  Get directions
+                  <svg class="ico"><use href="#i-arrow-up-right"/></svg>
+                </a>
+                <a class="btn btn--outline-light" href="tel:+918895918224">
+                  <svg class="ico"><use href="#i-phone"/></svg>
+                  Call
+                </a>
+                <button class="btn btn--outline-light" type="button" data-open-share>
+                  <svg class="ico"><use href="#i-share"/></svg>
+                  Share menu
+                </button>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="wrap footer__grid">
+        <div class="footer__brand">
+          <a class="brand brand--footer" href="#top" aria-label="Adda — back to top">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="38" height="38"><rect width="64" height="64" rx="15" fill="#FFC61A"/><path d="M19 47 32 15l13 32M25 36h14" fill="none" stroke="#0E1B3F" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="brand__text">
+              <span class="brand__name">Adda</span>
+              <span class="brand__sub">Biryani se Coffee Tak</span>
+            </span>
+          </a>
+          <p class="footer__addr">Over Bridge Road, Fatak, Budharaja,<br>Sambalpur, Odisha 768003</p>
+          <p class="footer__hours">Every day · 10 am – 4 pm &amp; 6 pm – 10 pm</p>
+        </div>
+
+        <nav class="footer__col" aria-label="Order links">
+          <h3>Order</h3>
+          <a href="https://www.zomato.com/sambalpur/adda-sambalpur-locality/order" target="_blank" rel="noopener">Zomato <svg class="ico"><use href="#i-arrow-up-right"/></svg></a>
+          <a href="https://www.swiggy.com/city/sambalpur/adda-biriyani-hub-budharaja-phatak-rest224745" target="_blank" rel="noopener">Swiggy <svg class="ico"><use href="#i-arrow-up-right"/></svg></a>
+          <a href="https://magicpin.in/Sambalpur/Danipali/Restaurant/Adda-Biryani-Hub/store/2c9762/menu" target="_blank" rel="noopener">magicpin <svg class="ico"><use href="#i-arrow-up-right"/></svg></a>
+          <a href="https://wa.me/918895918224?text=Hi%20Adda%2C%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener">WhatsApp <svg class="ico"><use href="#i-arrow-up-right"/></svg></a>
+        </nav>
+
+        <nav class="footer__col" aria-label="Find us">
+          <h3>Find us</h3>
+          <a href="https://www.google.com/maps/place?q=place_id:ChIJN3nva4kWIToR2YkzvS8oxPM" target="_blank" rel="noopener">Google Maps <svg class="ico"><use href="#i-arrow-up-right"/></svg></a>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=21.4791751,83.9781192" target="_blank" rel="noopener">Directions <svg class="ico"><use href="#i-arrow-up-right"/></svg></a>
+          <a href="tel:+918895918224">+91 88959 18224</a>
+          <button class="footer__linkbtn" type="button" data-open-share>Share this menu</button>
+        </nav>
+
+        <nav class="footer__col" aria-label="On this page">
+          <h3>On this page</h3>
+          <a href="#favourites">Favourites</a>
+          <a href="#menu">Full menu</a>
+          <a href="#photos">Photos</a>
+          <a href="#visit">Visit</a>
+        </nav>
+      </div>
+
+      <div class="wrap footer__bottom">
+        <p>© 2026 Adda · Biryani se Coffee Tak, Sambalpur. Menu rates from the in-store card; Zomato, Swiggy, Google Maps and magicpin are third-party services.</p>
+        <a class="footer__top" href="#top">Back to top <svg class="ico"><use href="#i-arrow-up"/></svg></a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Mobile quick actions -->
+  <nav class="mobilebar" aria-label="Quick actions">
+    <a class="mobilebar__btn" href="#menu"><svg class="ico"><use href="#i-list"/></svg>Menu</a>
+    <a class="mobilebar__btn" href="tel:+918895918224"><svg class="ico"><use href="#i-phone"/></svg>Call</a>
+    <a class="mobilebar__btn mobilebar__btn--primary" href="https://www.zomato.com/sambalpur/adda-sambalpur-locality/order" target="_blank" rel="noopener">Order on Zomato<svg class="ico"><use href="#i-arrow-up-right"/></svg></a>
+  </nav>
+
+  <!-- Share dialog -->
+  <dialog class="modal" id="shareDialog" aria-labelledby="shareTitle">
+    <div class="modal__head">
+      <div>
+        <p class="modal__kicker">Adda · Sambalpur</p>
+        <h2 id="shareTitle">Share the menu</h2>
+      </div>
+      <button class="icon-btn" type="button" data-close-dialog aria-label="Close share dialog">
+        <svg class="ico"><use href="#i-close"/></svg>
+      </button>
+    </div>
+    <div class="share__qr" id="qrCode" aria-label="QR code linking to this menu"></div>
+    <p class="share__hint">Point a phone camera at the code to open Adda's menu on the table.</p>
+    <div class="share__actions">
+      <button class="btn btn--navy" id="copyLinkBtn" type="button">
+        <svg class="ico"><use href="#i-copy"/></svg>
+        <span id="copyLinkLabel">Copy menu link</span>
+      </button>
+      <a class="btn btn--outline-dark" id="waShare" href="#" target="_blank" rel="noopener">
+        <svg class="ico"><use href="#i-whatsapp"/></svg>
+        WhatsApp
+      </a>
+    </div>
+    <p class="share__status" id="copyStatus" role="status" aria-live="polite"></p>
+  </dialog>
+
+  <!-- Photo lightbox -->
+  <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+    <button class="lightbox__close icon-btn icon-btn--light" type="button" data-close-dialog aria-label="Close photo">
+      <svg class="ico"><use href="#i-close"/></svg>
+    </button>
+    <figure class="lightbox__figure">
+      <img id="lightboxImg" alt="">
+      <figcaption class="lightbox__cap" id="lightboxCap"></figcaption>
+    </figure>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
