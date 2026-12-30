@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://addasambalpur.devance.in/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://addasambalpur.devance.in/assets/images/og.jpg</image:loc>
+      <image:title>Chicken Biryani at Adda Sambalpur</image:title>
+      <image:caption>A plate of chicken biryani with boiled egg, salan and onion raita at Adda — Biryani se Coffee Tak, Sambalpur.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://addasambalpur.devance.in/assets/images/biryani-plate.jpg</image:loc>
+      <image:title>Chicken Biryani plate — Adda Sambalpur</image:title>
+      <image:caption>Chicken biryani served with salan and onion raita.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://addasambalpur.devance.in/assets/images/biryani-raita.webp</image:loc>
+      <image:title>Biryani with salan and raita — Adda Sambalpur</image:title>
+      <image:caption>A plate of biryani with steel bowls of salan and onion raita.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://addasambalpur.devance.in/assets/images/interior-brick.webp</image:loc>
+      <image:title>Adda Sambalpur dining room</image:title>
+      <image:caption>Cobalt blue brick wall, yellow table and orange wooden chairs at Adda, Fatak, Budharaja.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://addasambalpur.devance.in/assets/images/interior-table.webp</image:loc>
+      <image:title>Corner table at Adda Sambalpur</image:title>
+      <image:caption>A yellow corner table and orange chairs against the blue brick wall.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://addasambalpur.devance.in/assets/images/dish-chilli-chicken.webp</image:loc>
+      <image:title>Chilly Chicken — Adda Sambalpur</image:title>
+      <image:caption>Chilly chicken with capsicum, onion and dried chillies.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://addasambalpur.devance.in/assets/images/dish-lollipop.webp</image:loc>
+      <image:title>Chicken Lollipop — Adda Sambalpur</image:title>
+      <image:caption>Six chicken lollipops with foil-wrapped bones on a long white plate.</image:caption>
+    </image:image>
+  </url>
+</urlset>

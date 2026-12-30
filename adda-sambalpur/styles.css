@@ -110,6 +110,18 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .svg-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
 
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .skip-link {
   position: fixed;
   top: 10px;
@@ -1048,6 +1060,40 @@ ul { margin: 0; padding: 0; list-style: none; }
 .visit__actions { display: flex; flex-wrap: wrap; gap: 10px; }
 
 /* ==========================================================================
+   FAQ — location, hours, ordering & menu questions
+   ========================================================================== */
+.faq { background: linear-gradient(180deg, var(--paper) 0%, #FBF2E1 100%); }
+.faq__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.faq__item {
+  padding: 22px 24px;
+  border: 1.5px solid var(--line);
+  border-radius: 20px;
+  background: var(--card);
+  box-shadow: 0 2px 0 rgba(14, 27, 63, .05);
+}
+.faq__item:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.faq__item h3 {
+  margin-bottom: 9px;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 20px;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--navy);
+  text-wrap: balance;
+}
+.faq__item p { font-size: 14.5px; line-height: 1.65; color: var(--body); }
+.faq__item a {
+  font-weight: 700;
+  color: var(--orange-ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+  border-radius: 4px;
+}
+.faq__item a:hover { color: var(--navy); }
+
+/* ==========================================================================
    FOOTER
    ========================================================================== */
 .footer { padding-top: clamp(48px, 6vw, 72px); background: var(--navy-deep); color: rgba(255, 246, 230, .74); }
@@ -1267,7 +1313,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   .toast { bottom: calc(88px + env(safe-area-inset-bottom, 0px)); }
   .hero__bar .status-pill { display: none; }
   .section-head { gap: 14px 28px; }
-  .section-aside { flex: none; width: auto; max-width: 46ch; }
+  .section-aside { flex: none; width: auto; max-width: 100%; }
 }
 
 @media (max-width: 700px) {
@@ -1316,6 +1362,9 @@ ul { margin: 0; padding: 0; list-style: none; }
   .visit__row { grid-template-columns: 42px minmax(0, 1fr); gap: 13px; }
   .visit__ico { width: 42px; height: 42px; border-radius: 12px; box-shadow: 2px 2px 0 var(--navy); }
   .hours { gap: 10px 22px; }
+  .faq__grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .faq__item { padding: 19px 20px; border-radius: 17px; }
+  .faq__item h3 { font-size: 18.5px; }
 
   .footer__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 20px; }
   .footer__col { gap: 9px; }

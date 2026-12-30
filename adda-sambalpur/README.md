@@ -12,7 +12,7 @@ node server.mjs          # http://127.0.0.1:4174
 # or: npm start / PORT=5000 node server.mjs
 ```
 
-No install step and no dependencies. For production, deploy this folder as the site root to any static host (Vercel config is included in `vercel.json`). After deploying, change the relative `og:image` in `index.html` to the full URL.
+No install step and no dependencies. For production, deploy this folder as the site root to any static host (Vercel config is included in `vercel.json`). The site's canonical base URL is **`https://addasambalpur.devance.in/`** — if that domain ever changes, update the absolute URLs in `index.html` (canonical, Open Graph, Twitter, JSON-LD), `sitemap.xml` and `robots.txt`.
 
 ## What is on the page
 
@@ -25,6 +25,7 @@ No install step and no dependencies. For production, deploy this folder as the s
 | Order | Zomato, Swiggy and call / WhatsApp cards with real ratings, plus a note on the online summer specials. |
 | Photos | Six real photos in a bento grid that open in a lightbox. |
 | Visit | Address, hours, phone, directions and a landmark card. |
+| FAQ | Seven plain-language answers (location, hours, ordering, menu prices, vegetarian options, popular dishes, online vs in-store pricing) with matching `FAQPage` structured data. |
 | Share | Native `<dialog>` share sheet with a QR code generated client-side, copy-link and WhatsApp share. |
 | Mobile | Fixed bottom quick bar (Menu · Call · Order on Zomato) below 760 px. |
 
@@ -103,6 +104,14 @@ Everything menu-related lives in `script.js` section 1 (`MENU`). Each section is
 - The hero and `<noscript>` copy say "101 dishes" and "101" is hard-coded in the `index.html` text; update those if the printed menu changes. The live result count is computed automatically.
 - Changing hours means editing `HOURS` in `script.js` **and** the static hours text in the hero, Visit section and footer in `index.html`.
 
+## SEO
+
+- **Canonical & indexing:** self-referencing canonical to `https://addasambalpur.devance.in/`, `robots` meta with `max-image-preview:large`, `lang="en-IN"` and local geo meta tags.
+- **Social cards:** absolute `og:url`, `og:image` (1040×780) with width/height/alt, `og:locale` `en_IN`, `og:site_name`, plus full Twitter `summary_large_image` tags.
+- **Structured data (JSON-LD):** `Restaurant` (address, coordinates, hours, cuisines, price range, phone, `sameAs` to Zomato / Swiggy / magicpin / Google Maps), `WebSite`, `WebPage`, a full `Menu` with all 15 sections and 104 dishes with INR prices, and `FAQPage` matching the visible FAQ. No `aggregateRating` is emitted — the Zomato/Swiggy ratings are third-party and the site does not collect its own reviews.
+- **Crawlable content:** static FAQ copy, descriptive `alt` text on every photo, one keyword-relevant `h1` (`Adda Sambalpur — Biryani se Coffee Tak`), and a `<noscript>` fallback. The JS-rendered menu is mirrored in the `Menu` JSON-LD so non-JS crawlers still see every dish and price.
+- **Files:** `robots.txt` allows everything and points to `sitemap.xml`; the sitemap lists the canonical URL with an image-sitemap extension for the food and interior photos. Both are served with the right MIME type by `server.mjs` and cached by `vercel.json`.
+
 ## Accessibility and performance notes
 
 - Skip link, semantic landmarks, real buttons, labelled search and diet toggle (`aria-pressed`), live result count (`role="status"`), visible focus rings, 44 px+ touch targets.
@@ -126,6 +135,8 @@ adda-sambalpur/
 ├─ server.mjs            zero-dependency static server (port 4174)
 ├─ vercel.json           static hosting headers / caching
 ├─ package.json          npm start / dev
+├─ robots.txt            crawler rules + sitemap reference
+├─ sitemap.xml           XML sitemap with image entries
 ├─ vendor/qrcode.js      qrcode-generator (MIT)
 └─ assets/
    ├─ favicon.svg
